@@ -1,4 +1,4 @@
-# 2020년 2학기 오픈 소스 소프트웨어 프로젝트 9팀 일칠월장 Wiki
+# 일칠월장위키
 - [Home](https://github.com/CSID-DGU/2020-2-OSSP-CP-17woljang-9/wiki) of the Wiki  
 # 협업 방법  
 1. [협업 시작하기](https://github.com/CSID-DGU/2020-2-OSSP-CP-17woljang-9/wiki/1.-%ED%98%91%EC%97%85-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)  
