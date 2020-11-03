@@ -11,6 +11,7 @@
 ## 파이썬, 알고리즘 관련 꿀정보
 * [추천 도서](https://github.com/CSID-DGU/2020-2-OSSP-CP-17woljang-9/wiki/%EC%B6%94%EC%B2%9C-%EB%8F%84%EC%84%9C)
 * [추천 영상](https://github.com/CSID-DGU/2020-2-OSSP-CP-17woljang-9/wiki/%EC%B6%94%EC%B2%9C-%EC%98%81%EC%83%81)
-## 아이디어 관련
+## 기타
 * [게임 개발 아이디어](https://github.com/CSID-DGU/2020-2-OSSP-CP-17woljang-9/wiki/%EA%B2%8C%EC%9E%84-%EA%B0%9C%EB%B0%9C-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4)
 * [예전 파이썬 기반 테트리스 OSSP프로젝트](https://github.com/CSID-DGU/2020-2-OSSP-CP-17woljang-9/wiki/%EC%98%88%EC%A0%84-%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EA%B8%B0%EB%B0%98-%ED%85%8C%ED%8A%B8%EB%A6%AC%EC%8A%A4-OSSP%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
+* [테트리스 깃허브 공유](https://github.com/CSID-DGU/2020-2-OSSP-CP-17woljang-9/wiki/%ED%85%8C%ED%8A%B8%EB%A6%AC%EC%8A%A4-%EA%B9%83%ED%97%88%EB%B8%8C-%EA%B3%B5%EC%9C%A0)
